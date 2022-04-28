@@ -4,6 +4,8 @@
 ### [Video Demonstration](https://github.com/ninomcgowan/StompBox3000/wiki/Video-Demonstration) <br/>
 
 # Hardware
+### [First Trial]() <br/>
+### [Alternative Option]() <br/>
 ### [Schematics](https://github.com/ninomcgowan/StompBox3000/wiki/Schematics) <br/>
 
 # Software
