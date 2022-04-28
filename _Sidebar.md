@@ -4,7 +4,7 @@
 ### [Video Demonstration](https://github.com/ninomcgowan/StompBox3000/wiki/Video-Demonstration) <br/>
 
 # Hardware
-### [Schematics]() <br/>
+### [Schematics](https://github.com/ninomcgowan/StompBox3000/wiki/Schematics) <br/>
 
 # Software
 
