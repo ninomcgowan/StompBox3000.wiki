@@ -4,7 +4,7 @@
 
 # Hardware
 ### [First Attempt](https://github.com/ninomcgowan/StompBox3000/wiki/First-Attempt) <br/>
-### [Alternative Option]() <br/>
+### [Alternative Option](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) <br/>
 
 # Software
 
