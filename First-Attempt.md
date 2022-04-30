@@ -1,1 +1,7 @@
-Design of the first output/input audio circuit
+## Description
+
+## Schematics
+
+## Video Demonstration
+
+## Why we find a different approach
