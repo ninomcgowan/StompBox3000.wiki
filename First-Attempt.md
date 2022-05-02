@@ -1,11 +1,36 @@
 ## Description
-![image](https://user-images.githubusercontent.com/98726670/166178965-2b3f4ebc-e0dc-43fe-8d88-7adc84e6a7cd.png)
+In our initial attempt, we wanted to build everything from scratch. This included all of the electronics involved in amplifying the signals as well as coding in the embedded system. We drafted the following prototype block diagram:
+ 
+![prototype](https://user-images.githubusercontent.com/98726670/166182052-414891a9-41bd-4c0a-bcc3-ca732df9d38b.png)
 
 ## Schematics
+### Input Amplification Circuit:
+The following circuit was used before the input signal reached the Arduino. 
+
+![image](https://user-images.githubusercontent.com/98726670/166180865-9e2ba37a-2d30-46a5-9355-17bb0e3bfb93.png)
+
+Input 10kHz Signal measured on an oscilloscope:
+
+<img src="https://user-images.githubusercontent.com/98726670/166183522-d01b023a-d5de-4c6e-af45-531e95493051.jpg" width="600" height="400">
+
+### Output Amplification Circuit:
+We used the LM386 to amplify the output signal. The circuit we used was derived from the datasheet.
+
 ![image](https://user-images.githubusercontent.com/98726670/166179034-2cfd9ab8-5122-4a80-80ed-1e3a33ffe5df.png)
+
+
+Noisy Output Signal:
+
+<img src="https://user-images.githubusercontent.com/98726670/166183541-c70d03a3-4293-4702-9a04-d9c8721d1717.jpg" width="600" height="400">
+
+Corrected Output Signal:
+
+<img src="https://user-images.githubusercontent.com/98726670/166183528-ae7848a1-28f6-468f-b9cf-98a16d2b7bf6.jpg" width="600" height="400">
 
 
 ## Video Demonstration
 
+https://youtu.be/Q9FgCc7oREU
+
 ## Why we found a different approach
-This method worked but our focus began shifting more to electronics rather than Embedded systems. So instead of reinventing the wheel, we decided to purchase a shield.
+Although it was a good experience making this circuit, our focus began shifting more to electronics rather than to the embedded system. So instead of reinventing the wheel, we decided to purchase a ready-made shield that we could easily manipulate within the system.
