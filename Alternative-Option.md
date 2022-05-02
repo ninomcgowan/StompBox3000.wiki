@@ -29,13 +29,11 @@ The amount of audio that can be stored depends upon the sample rate and the bit 
 
 ## Integrated Circuit Breakdown
 
-TS922IN or TLV2462 opamp IC - 
+MCP3201 ADC IC - The Microchip Technology Inc. MCP3201 device is a successive approximation 12-bit Analog-to-Digital (A/D) Converter with on-board sample and holds circuitry.  Communication with the device is done using a simple serial interface compatible with the SPI protocol. The device is capable of sample rates of up to 100 ksps at a clock rate of 1.6 MHz.
 
-MCP3201 ADC IC - 
+MCP4921 DAC IC -  single-channel 8-bit, 10-bit, and 12-bit buffered voltage output Digital-to-Analog Converters (DACs), respectively. The devices operate from a single 2.7V to 5.5V supply with an SPI-compatible Serial Peripheral Interface. The devices include double-buffered registers, allowing synchronous updates of the DAC output using the LDAC pin.
 
-MCP4921 DAC IC - 
-
-23LCV1024 SRAM IC (x2) - 
+23LCV1024 SRAM IC (x2) - 1 Mbit Serial SRAM device. The memory is accessed via a simple Serial Peripheral Interface (SPI) compatible serial bus. The bus signals required are a clock input (SCK) plus separate data in (SI) and data out (SO) lines. Access to the device is controlled through a Chip Select (CS) input. This device also supports unlimited reads and writes to the memory array, and supports data backup via an external battery/coin cell connected to pin 7.
 
 ## Schematic & Board Design
 ![image](https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png)
