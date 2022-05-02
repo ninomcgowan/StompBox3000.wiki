@@ -23,17 +23,18 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 ### Output Volume
 
 ### Memory Capacity 
- - The Audio Hacker has 256K of serial SRAM to store audio samples. You can store multiple samples if you divide the memory into banks or chunks, but there is an upper bound on the total amount of audio that can be recorded.
-
-The amount of audio that can be stored depends upon the sample rate and the bit resolution. Both of these affect the quality of the audio. Higher quality means less capacity. If lower-quality audio is sufficient for your project, you can store much longer samples.
+ - The Audio Hacker has 256K of serial SRAM to store audio samples. You can store multiple samples if you divide the memory into banks or chunks, but there is an upper bound on the total amount of audio that can be recorded. The amount of audio that can be stored depends upon the sample rate and the bit resolution. Both of these affect the quality of the audio. Higher quality means less capacity.
 
 ## Integrated Circuit Breakdown
 
-MCP3201 ADC IC - The Microchip Technology Inc. MCP3201 device is a successive approximation 12-bit Analog-to-Digital (A/D) Converter with on-board sample and holds circuitry.  Communication with the device is done using a simple serial interface compatible with the SPI protocol. The device is capable of sample rates of up to 100 ksps at a clock rate of 1.6 MHz.
+### MCP3201 ADC IC 
+- The Microchip Technology Inc. MCP3201 device is a successive approximation 12-bit Analog-to-Digital (A/D) Converter with on-board sample and holds circuitry.  Communication with the device is done using a simple serial interface compatible with the SPI protocol. The device is capable of sample rates of up to 100 ksps at a clock rate of 1.6 MHz.
 
-MCP4921 DAC IC -  single-channel 8-bit, 10-bit, and 12-bit buffered voltage output Digital-to-Analog Converters (DACs), respectively. The devices operate from a single 2.7V to 5.5V supply with an SPI-compatible Serial Peripheral Interface. The devices include double-buffered registers, allowing synchronous updates of the DAC output using the LDAC pin.
+### MCP4921 DAC IC 
+- single-channel 8-bit, 10-bit, and 12-bit buffered voltage output Digital-to-Analog Converters (DACs), respectively. The devices operate from a single 2.7V to 5.5V supply with an SPI-compatible Serial Peripheral Interface. The devices include double-buffered registers, allowing synchronous updates of the DAC output using the LDAC pin.
 
-23LCV1024 SRAM IC (x2) - 1 Mbit Serial SRAM device. The memory is accessed via a simple Serial Peripheral Interface (SPI) compatible serial bus. The bus signals required are a clock input (SCK) plus separate data in (SI) and data out (SO) lines. Access to the device is controlled through a Chip Select (CS) input. This device also supports unlimited reads and writes to the memory array, and supports data backup via an external battery/coin cell connected to pin 7.
+### 23LCV1024 SRAM IC (x2) 
+- 1 Mbit Serial SRAM device. The memory is accessed via a simple Serial Peripheral Interface (SPI) compatible serial bus. The bus signals required are a clock input (SCK) plus separate data in (SI) and data out (SO) lines. Access to the device is controlled through a Chip Select (CS) input. This device also supports unlimited reads and writes to the memory array, and supports data backup via an external battery/coin cell connected to pin 7.
 
 ## Schematic & Board Design
 ![image](https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png)
