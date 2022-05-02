@@ -1,5 +1,7 @@
-Video
+## Videos
 
-https://user-images.githubusercontent.com/98726670/166175104-068979c1-7827-4019-be64-bc2f7a0fa1cb.mp4
+[Bit Crusher Distortion Effect](https://youtube.com/shorts/sht-X6jDqgM?feature=share)
 
+[Real Time Reverse](https://youtube.com/shorts/eEf3rPRMur4?feature=share)
 
+[Echo Effect](https://youtube.com/shorts/rj4C3ChLI44?feature=share)
