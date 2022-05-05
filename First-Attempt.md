@@ -31,6 +31,7 @@ Corrected Output Signal:
 ## Video Demonstration
 
 https://youtu.be/Q9FgCc7oREU
+<img src="https://github.com/ninomcgowan/StompBox3000/blob/0d1fbd303e6351421a934ce31b22bbdd527bbbb5/First_Attempt_Demonstration.gif" width="600" height="400">
 
 ## Why we found a different approach
 Although it was a good experience making this circuit, our focus began shifting more to electronics rather than to the embedded system. So instead of reinventing the wheel, we decided to purchase a ready-made shield that we could easily manipulate within the system.
