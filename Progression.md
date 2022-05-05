@@ -1,11 +1,11 @@
-March 15 - Obtain Schematics for Input and Output sections of the Audio device (Team - Done)
+### March 15 - Obtain Schematics for Input and Output sections of the Audio device
 
-March 18 - Build and configure Input (Jordan)
+### March 18 - Build and configure Input 
 
-March 30 - Build and configure Output (Jordan)
+### March 30 - Build and configure Output 
 
-April 08 - Finish ordering all necessary parts (Nhu)
+### April 08 - Finish ordering all necessary parts 
 
-April 13 - Create DSP code for altering input signal in real-time (Nino, Tanmay)
+### April 13 - Create DSP code for altering input signal in real-time 
 
-April 20 - Complete Project, finalize housing for device.
+### April 20 - Complete Project, finalize housing for device.
