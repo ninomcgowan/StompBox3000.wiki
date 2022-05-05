@@ -9,10 +9,12 @@
 ### [Alternative Option](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) <br/>
 
 # Software
+### [Flowchart]()
 ### [Echo Effect]()
 ### [Low Pitch Effect]()
 ### [Reverse Effect]()
 ### [Filter Effect]()
+### [Putting Everything Together]()
 
 # Conclusion
 ### [Summary](https://github.com/ninomcgowan/StompBox3000/wiki/Summary)<br/>
