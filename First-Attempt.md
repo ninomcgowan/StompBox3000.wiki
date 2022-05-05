@@ -30,7 +30,8 @@ Corrected Output Signal:
 
 ## Video Demonstration
 
-https://youtu.be/Q9FgCc7oREU
+Here is the [video link](https://youtu.be/Q9FgCc7oREU) to show how the circuit we built from scratch works.
+
 <img src="https://github.com/ninomcgowan/StompBox3000/blob/0d1fbd303e6351421a934ce31b22bbdd527bbbb5/First_Attempt_Demonstration.gif" width="600" height="400">
 
 ## Why we found a different approach
