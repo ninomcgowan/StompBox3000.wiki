@@ -13,4 +13,8 @@ It's great to be in this team and work on the guitar pedal project. This project
 
 ### [Nino McGowan](https://github.com/ninomcgowan)
 
+Hey, my name is Nino McGowan and I am a junior computer engineering major. Outside of school, I love to exercise by working out or playing soccer and basketball. I am also big into all types of music, but mostly rap. Fun fact: my first concert was a local Chicago rapper named Supa Bwe(boy) when I was in the 8th grade.
+
+This team was very fun to work with because we worked well together. Outside of the project, I enjoyed getting to know my group members and their interests outside of school. 
+
 ### [Tanmay Bhatkar](https://github.com/bhatkatm)
