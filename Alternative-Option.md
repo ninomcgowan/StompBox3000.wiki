@@ -10,22 +10,23 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 ## Features
 
 ### [3.5mm Jacks](https://www.cuidevices.com/product/resource/sj2-3581x-smt.pdf)
- - The stereo input is converted to mono, and the output is always mono. Solder pads are provided for input and output in case you want to use different types of connectors.
 
-<p align = "center">
-![image](https://user-images.githubusercontent.com/98726670/167283895-a4393215-edd5-4825-a29b-d5a2878ed6ed.png)
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167283895-a4393215-edd5-4825-a29b-d5a2878ed6ed.png">
+
+ - The stereo input is converted to mono, and the output is always mono. Solder pads are provided for input and output in case you want to use different types of connectors.
+<br/>
 
 ### [Bypass Switch ](https://www.nkkswitches.com/pdf/MSnonilluminated.pdf)
+
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167283916-529271f8-ede8-4d29-a41a-38cfcae9dfff.png">
+
  - allows you to hear the input signal (after it has been converted to mono) on the output. This switch allows you to compare the original signal with the processed output of the Audio Hacker.
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167283916-529271f8-ede8-4d29-a41a-38cfcae9dfff.png" height="150">
-
 ### [Preamp Gain](https://www.piher.net/pdf/PS6_PSx6.pdf)
- - allows you to amplify weak input signals.
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167284009-3b4ebb38-2b70-423c-b977-586bf153ea5a.png" height="150">
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284009-3b4ebb38-2b70-423c-b977-586bf153ea5a.png">
+
+ - allows you to amplify weak input signals.
 
 ### [Output Volume](https://www.digikey.com/en/products/result?s=N4IgTCBcDaIIwAYAEBrA9gCwLZIIYFcATASzSQAc0AXEAXQF8g)
 
