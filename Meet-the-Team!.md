@@ -21,6 +21,7 @@ Due to my heavy involvement in music, I had a huge interest in this project. It 
 
 Hey, my name is Nino McGowan and I am a junior computer engineering major. Outside of school, I love to exercise by working out or playing soccer and basketball. I am also big into all types of music, but mostly rap. Fun fact: my first concert was by a local Chicago rapper named Supa Bwe(boy) when I was in the 8th grade.
 
+<p align = "center">
 <img src = "https://user-images.githubusercontent.com/98726670/167282329-d2a43476-c14d-4485-a9e7-8857e3e16bf3.png" height="200">
 
 This team was very fun to work with because we worked well together. Outside of the project, I enjoyed getting to know my group members and their interests outside of school. 
