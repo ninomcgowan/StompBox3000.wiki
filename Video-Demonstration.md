@@ -5,18 +5,23 @@ For our first milestone, we uploaded each effect individually to the Arduino to 
 
 Once we determined that each effect worked, in the second milestone we combined the effects in the code (as shown in the software section) to have a Multi-Effect (Multi-FX) array available from one upload to the Arduino which could be toggled with a button. An OLED display was also implemented. The good thing about this board is that it can be tested using a guitar or any standard 3.5mm connection. For ease of debugging and testing you may notice that our multi-fx video is done using a standard connection to a laptop while the individual effects were tested on a guitar.
 
-## Individual Effects and Functions
+## Individual Effects
 
-[Bit Crusher Distortion Effect](https://youtube.com/shorts/sht-X6jDqgM?feature=share)
+Youtube link to the [Bit Crusher Distortion Effect](https://youtube.com/shorts/sht-X6jDqgM?feature=share) demonstration.
 
-![R8RGIWN](https://user-images.githubusercontent.com/98726670/167282938-208c9632-246b-4dfb-9366-5a90e8e42b67.gif)
+![RWG4D8S (1)](https://user-images.githubusercontent.com/98726670/167283624-9f8d193a-9e66-436d-9cd5-0051fedca12a.gif)
 
-[Real Time Reverse](https://youtube.com/shorts/eEf3rPRMur4?feature=share)
+Youtube link to the [Real Time Reverse Effect](https://youtube.com/shorts/eEf3rPRMur4?feature=share) demonstration.
 
-![RWG4D8S](https://user-images.githubusercontent.com/98726670/167283264-b75313b7-613e-432b-bfb1-d4a1509b63a8.gif)
+![R8RGIWN (2)](https://user-images.githubusercontent.com/98726670/167283695-125e7ebd-b7e9-4212-a67f-649f3883a6c9.gif)
 
-[Echo Effect](https://youtube.com/shorts/rj4C3ChLI44?feature=share)
+Youtube link to the [Echo Effect](https://youtube.com/shorts/rj4C3ChLI44?feature=share) demonstration.
+
+![R5F7RIN](https://user-images.githubusercontent.com/98726670/167283535-a0f86838-26e7-40c4-87d6-865ad1399e6b.gif)
+
 
 ## Multi-FX
 
+
 ..place video here..
+
