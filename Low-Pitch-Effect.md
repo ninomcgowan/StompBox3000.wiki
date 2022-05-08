@@ -2,6 +2,4 @@
 
 ### How does it sound?
 
-### How to Implement the Low Pitch Effect
-
 ### Video Demonstration
