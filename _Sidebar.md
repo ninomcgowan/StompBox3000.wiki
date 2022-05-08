@@ -14,7 +14,7 @@
 ### [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect)
 ### [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse-Effect)
 ### [Filter Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect)
-### [OLED Display](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect)
+### [OLED Display](https://github.com/ninomcgowan/StompBox3000/wiki/OLED-Display)
 ### [Putting Everything Together]()
 
 # Conclusion
