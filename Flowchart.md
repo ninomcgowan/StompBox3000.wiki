@@ -12,7 +12,7 @@ Basically, two buttons are used to select different effects. Those two buttons a
 --- GIF goes here
 
 The right most button is used to move forward, and the left one is used to move backward. There are six effects in total, which will be describes in details in the next sections:
-* [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect)
-* [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect)
-* [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
-* [Filter Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect): This includes low pass, band pass, and high pass filters
+* [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect) - A short sample is recorded and played after the original sound some delay time. 
+* [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect) - Plays the sound in a lower tone.
+* [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse) - Basically stores 3 seconds of the audio sample and play it in reverse.
+* [Filter Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect) - This includes low pass, band pass, and high pass filters.
