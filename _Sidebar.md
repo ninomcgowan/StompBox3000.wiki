@@ -10,7 +10,7 @@
 
 # Software
 ### [Flowchart](https://github.com/ninomcgowan/StompBox3000/wiki/Flowchart)
-### [Echo Effect]()
+### [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect)
 ### [Low Pitch Effect]()
 ### [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
 ### [Filter Effect]()
