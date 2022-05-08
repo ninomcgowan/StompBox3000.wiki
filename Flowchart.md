@@ -1,1 +1,14 @@
-Flowchart goes here
+In this section, we will give you an overview of how to use the system. Image 1 summarizes what we had in this project.
+
+<p align = "center">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/8683d3a744283ae5c8f1e791de790bc296832917/Overview-Diagram.png" width="500">
+</p>
+<p align = "center">
+<b>Image 1 - Overview Diagram
+</p>
+
+Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. The right most button is used to move forward, and the left one is used to move backward. There are six effects in total, which will be describes in details in the next sections:
+* [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect)
+* [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect)
+* [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
+* [Filter](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect): This includes low pass, band pass, and high pass filter
