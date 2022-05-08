@@ -7,7 +7,11 @@ In this section, we will give you an overview of how to use the system. Image 1 
 <b>Image 1 - Overview Diagram
 </p>
 
-Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. The right most button is used to move forward, and the left one is used to move backward. There are six effects in total, which will be describes in details in the next sections:
+Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. 
+
+--- GIF goes here
+
+The right most button is used to move forward, and the left one is used to move backward. There are six effects in total, which will be describes in details in the next sections:
 * [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect)
 * [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect)
 * [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
