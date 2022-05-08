@@ -12,8 +12,8 @@ It's great to be in this team and work on the guitar pedal project. This project
 ### [Jordan Hamlett](https://github.com/hamletje)
 Hey, I'm Jordan! Currently, I am a Junior Electrical Engineering major with an interest in power electronics and renewable energy. Some fun facts about me are that I am in a band called Resonance and I'm from the beautiful Caribbean nation of St. Vincent and the Grenadines.
 
-<img src = "https://user-images.githubusercontent.com/98726670/167282162-fafb8009-4a59-4ef7-b23a-a93cd7e4ad20.png" height="300">
-<img src = "https://user-images.githubusercontent.com/98726670/167282167-d8a20d78-ad98-47aa-9fc8-4d5bf700ed77.png" height="300">
+<img src = "https://user-images.githubusercontent.com/98726670/167282162-fafb8009-4a59-4ef7-b23a-a93cd7e4ad20.png" height="250">
+<img src = "https://user-images.githubusercontent.com/98726670/167282167-d8a20d78-ad98-47aa-9fc8-4d5bf700ed77.png" height="250">
 
 Due to my heavy involvement in music, I had a huge interest in this project. It was fun for me to actually understand how audio is processed by a microchip and manipulated at a low level along with various passive elements to make a guitar sound however you want.
 
