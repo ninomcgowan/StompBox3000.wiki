@@ -11,4 +11,4 @@ Basically, two buttons are used to select different effects. Those two buttons a
 * [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect)
 * [Low Pitch Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Low-Pitch-Effect)
 * [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
-* [Filter Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect): This includes low pass, band pass, and high pass filter
+* [Filter Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Filter-Effect): This includes low pass, band pass, and high pass filters
