@@ -1,1 +1,7 @@
-Description of filter effect goes here
+### What is Filter Effect?
+
+### How does it sound?
+
+### How to Implement the Filter Effect
+
+### Video Demonstration
