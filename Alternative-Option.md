@@ -12,8 +12,13 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 ### 3.5mm Jacks
  - The stereo input is converted to mono, and the output is always mono. Solder pads are provided for input and output in case you want to use different types of connectors.
 
+![image](https://user-images.githubusercontent.com/98726670/167283895-a4393215-edd5-4825-a29b-d5a2878ed6ed.png)
+
 ### Bypass Switch 
  - allows you to hear the input signal (after it has been converted to mono) on the output. This switch allows you to compare the original signal with the processed output of the Audio Hacker.
+
+
+![image](https://user-images.githubusercontent.com/98726670/167283916-529271f8-ede8-4d29-a41a-38cfcae9dfff.png)
 
 ### Preamp Gain 
  - allows you to amplify weak input signals. For inputs from an MP3 music player (e.g. iPod) or computer, this potentiometer should be set to its lowest level (no gain).
