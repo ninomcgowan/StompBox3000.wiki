@@ -1,7 +1,7 @@
 In this section, we will give you an overview of how to use the system. Image 1 summarizes what we had in this project.
 
 <p align = "center">
-<img src = "https://github.com/ninomcgowan/StompBox3000/blob/main/OVerview-Diagram.png" width="500">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/57aab992bf406eac0b987770be3b5569e0d44b6c/OVerview-Diagram.png" width="500">
 </p>
 <p align = "center">
 <b>Image 1 - Overview Diagram
