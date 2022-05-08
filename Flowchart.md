@@ -7,7 +7,7 @@ In this section, we will give you an overview of how to use the system. Image 1 
 <b>Image 1 - Overview Diagram
 </p>
 
-Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. 
+Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. Those effects are displayed to the OLED which allows the users to know which effect is playing.
 
 --- GIF goes here
 
