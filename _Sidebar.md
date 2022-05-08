@@ -12,7 +12,7 @@
 ### [Flowchart](https://github.com/ninomcgowan/StompBox3000/wiki/Flowchart)
 ### [Echo Effect]()
 ### [Low Pitch Effect]()
-### [Reverse Effect]()
+### [Reverse Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Reverse)
 ### [Filter Effect]()
 ### [Putting Everything Together]()
 
