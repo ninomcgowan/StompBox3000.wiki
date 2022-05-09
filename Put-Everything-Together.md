@@ -2,6 +2,8 @@ So far, if you go over all the previous pages, you may have a good understanding
 
 Once you upload these two files to two Arduinos, put your shield on the multiEffects Arduino, just like this
 
+<p align = "center">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/10a2de37b0dc4d0b655b001c5be2343e590c0eed/Images/put-shield-on.gif" width="500">
 
 Then set up your [OLED Display](https://github.com/ninomcgowan/StompBox3000/wiki/OLED-Display) and you are good to go. Refer back to this [demonstration page](https://github.com/ninomcgowan/StompBox3000/wiki/Video-Demonstration) to see how the program works. 
 
