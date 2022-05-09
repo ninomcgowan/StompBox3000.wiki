@@ -8,7 +8,7 @@ There are three types of communication that you can implement on Arduino: I2C, S
  
 Built on UART communication, the SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). For more information about the library, please refer to this [link](https://www.arduino.cc/en/Reference/softwareSerial).
 
-### Hardware - Schematics
+## Hardware - Schematics
 
 To enable SUART communication, we also need to connect the D2 and D3 of the two Arduinos. Also, to make sure that they share the same ground, we connect two GND pins of them together. 
 
