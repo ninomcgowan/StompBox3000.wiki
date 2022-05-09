@@ -41,25 +41,25 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 ## Integrated Circuit Breakdown
 
 ### [MCP3201 ADC IC](https://ww1.microchip.com/downloads/en/DeviceDoc/21290F.pdf)
+
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284160-a40e3888-8602-4f2e-9572-fa77273a5bfc.png">
+
 - The Microchip Technology Inc. MCP3201 device is a successive approximation 12-bit Analog-to-Digital (A/D) Converter with on-board sample and holds circuitry.  Communication with the device is done using a simple serial interface compatible with the SPI protocol. The device is capable of sample rates of up to 100 ksps at a clock rate of 1.6 MHz.
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167284160-a40e3888-8602-4f2e-9572-fa77273a5bfc.png" height="150">
-
 ### [MCP4921 DAC IC](https://ww1.microchip.com/downloads/en/DeviceDoc/22248a.pdf) 
+
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284139-16c3e293-6a74-430a-9de2-9603d4fd719a.png">
+
 - single-channel 8-bit, 10-bit, and 12-bit buffered voltage output Digital-to-Analog Converters (DACs), respectively. The devices operate from a single 2.7V to 5.5V supply with an SPI-compatible Serial Peripheral Interface. The devices include double-buffered registers, allowing synchronous updates of the DAC output using the LDAC pin.
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167284139-16c3e293-6a74-430a-9de2-9603d4fd719a.png" height="150">
-
-
 ### [23LCV1024 SRAM IC](https://ww1.microchip.com/downloads/en/DeviceDoc/25156A.pdf) (x2) 
+
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284082-b1d940ae-05c9-4e64-a661-e8ab2c670c55.png">
+
 - 1 Mbit Serial SRAM device. The memory is accessed via a simple Serial Peripheral Interface (SPI) compatible serial bus. The bus signals required are a clock input (SCK) plus separate data in (SI) and data out (SO) lines. Access to the device is controlled through a Chip Select (CS) input. This device also supports unlimited reads and writes to the memory array, and supports data backup via an external battery/coin cell connected to pin 7.
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167284082-b1d940ae-05c9-4e64-a661-e8ab2c670c55.png" height="150">
-
 ## Schematic & Board Design
-![image](https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png)
 
-![image](https://user-images.githubusercontent.com/98726670/166178568-c6d609c6-92ff-4ab8-a8f3-3b541c71427b.png)
+<img align="right" width="600" height="400" src="https://user-images.githubusercontent.com/98726670/166178568-c6d609c6-92ff-4ab8-a8f3-3b541c71427b.png">
+
+<img width="500" height="400" src="https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png">
