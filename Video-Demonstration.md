@@ -25,7 +25,7 @@ Youtube link to the [Echo Effect](https://youtube.com/shorts/rj4C3ChLI44?feature
 Here is the Youtube link to the [Full Effect](https://youtu.be/yD9j0BP6wDw) demonstration. It was demonstrated with a speaker, instead of the guitar, to give you all another way to get the input, which is from a laptop, and output, which is a small speaker.
 
 <p align="center">
-<img width="600" height="400" src="https://github.com/ninomcgowan/StompBox3000/blob/1ad0bb9101d523c22cf4cf833472f8f77501c891/Images/full_effect.gif
+<img src="https://github.com/ninomcgowan/StompBox3000/blob/1ad0bb9101d523c22cf4cf833472f8f77501c891/Images/full_effect.gif
 ">
 
 
