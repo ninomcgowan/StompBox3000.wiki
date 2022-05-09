@@ -21,12 +21,14 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 <img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167283916-529271f8-ede8-4d29-a41a-38cfcae9dfff.png">
 
  - allows you to hear the input signal (after it has been converted to mono) on the output. This switch allows you to compare the original signal with the processed output of the Audio Hacker.
+<br/>
 
 ### [Preamp Gain](https://www.piher.net/pdf/PS6_PSx6.pdf)
 
 <img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284009-3b4ebb38-2b70-423c-b977-586bf153ea5a.png">
 
  - allows you to amplify weak input signals.
+<br/><br/>
 
 ### [Output Volume](https://www.digikey.com/en/products/result?s=N4IgTCBcDaIIwAYAEBrA9gCwLZIIYFcATASzSQAc0AXEAXQF8g)
 
