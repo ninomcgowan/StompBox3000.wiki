@@ -1,4 +1,4 @@
-# What is OLED Display?
+## What is OLED Display?
 
 <p align="center">
 <img width="700" height="250" src="https://github.com/ptyn7600/snake-game-tilting/blob/main/Images/OLED.jpeg">
@@ -10,15 +10,23 @@ OLED (Organic Light-Emitting Diode) Display is an alternative for the LCD displa
 
 If you are into how the OLED display works, please refer to this [link](https://www.explainthatstuff.com/how-oleds-and-leps-work.html). For now, we will move on to use it in our project.
 
-# What is SUART Communication?
+## What is SUART Communication?
 
-# How to interface it with Arduino
+There are three types of communication that you can implement on Arduino: I2C, SPI, and UART. UART, which stands for Universal Asynchronous Reception and Transmission, is a simple serial communication protocol that allows the host (Arduino) to communicate with serial devices. UART supports bidirectional, asynchronous, and serial data transmission. It uses 2 data lines to communicate with each other which are: TX (Pin 1) and RX (Pin 0) [1].
+* TX – Used for transmitting
+* RX – Used for receiving
 
-## Description
+They are connected between two devices (eg. USB on Arduino and computer)SUART stands for Soft Universal Asynchronous Receiver/Transmitter. It is a hardware device (or circuit) used for serial communication between two devices.
+
+https://www.arduino.cc/en/Reference/softwareSerial
+
+## How to interface it with Arduino
+
+### Description
 
 In this project, we use the OLED display to display the current effect that is played. Due to the limitation in memory of the Arduino, we use another Arduino to extend the memory, and SUART communication is used to connect the two Arduinos. 
 
-## Hardware - Schematics
+### Hardware - Schematics
 
 The figure below shows you how to connect the OLED display to the Arduino.
 
@@ -48,7 +56,7 @@ In addition to that, to enable SUART communication, we also need to connect D2 a
 
 <br/>
 
-## Software - Coding
+### Software - Coding
 Once you set up your OLED with the Arduino shown the schematics section, you are ready to try this [testing code](https://github.com/ptyn7600/snake-game-tilting/blob/main/HelloWorld/HelloWorld.ino). It will print out "Hello World" to the screen, shown in Image 2 below. 
 
 <p align="center">
