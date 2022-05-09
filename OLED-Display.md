@@ -16,7 +16,7 @@ There are three types of communication that you can implement on Arduino: I2C, S
 * TX – Used for transmitting
 * RX – Used for receiving
  
-They are connected between two devices (eg. USB on Arduino and computer)SUART stands for Soft Universal Asynchronous Receiver/Transmitter. It is a hardware device (or circuit) used for serial communication between two devices.
+Built on UART communication, SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). 
 
 https://www.arduino.cc/en/Reference/softwareSerial
 
