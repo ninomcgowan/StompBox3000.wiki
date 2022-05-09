@@ -7,4 +7,4 @@
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=23) to see how the echo sounds.
 
 <p align="center">
-<img src="https://github.com/ninomcgowan/StompBox3000/blob/50fb7c1140df3b015fa13aa905b7c4bcaf751e11/Images/reverse.gif">
+<img src="https://github.com/ninomcgowan/StompBox3000/blob/50fb7c1140df3b015fa13aa905b7c4bcaf751e11/Images/low_pitch.gif">
