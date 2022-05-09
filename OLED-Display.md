@@ -6,7 +6,7 @@ There are three types of communication that you can implement on Arduino: I2C, S
 * TX – Used for transmitting
 * RX – Used for receiving
  
-Built on UART communication, SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). For more information about the library, please refer to this [link](https://www.arduino.cc/en/Reference/softwareSerial).
+Built on UART communication, the SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). For more information about the library, please refer to this [link](https://www.arduino.cc/en/Reference/softwareSerial).
 
 ### Hardware - Schematics
 
@@ -116,7 +116,7 @@ It's pretty simple to use the OLED. Follow this syntax to set the display
     // print something in here
   } while (u8g.nextPage());
 ```
-In this project, we use u8g.drawBitmapP() function to draw what we want to show. Please refer to this [link](https://miliohm.com/how-to-draw-or-print-bitmap-to-oled-display-arduino/) to see the steps of drawing images on the OLED. Basically, you need to create the BMP files, and I use paint software on Microsoft to create them. Then, LCD Assistant is used to generate the bit array. Finally, in the code, we draw them as following: 
+In this project, we use u8g.drawBitmapP() function to draw what we want to show. Please refer to this [link](https://miliohm.com/how-to-draw-or-print-bitmap-to-oled-display-arduino/) to see the steps of drawing images on the OLED. Basically, you need to create the BMP files, and I use paint software on Microsoft to create them. Then, LCD Assistant is used to generate the bit array. Finally, in the code, we draw them as follows: 
 
 ```
 u8g.drawBitmapP( 0, 0, 16, 64, echo); // echo is the name of the array I generated
