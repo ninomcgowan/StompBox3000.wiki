@@ -5,7 +5,7 @@ Hi everyone, I'm Nhu. I'm a junior in computer engineering at the time I am writ
 <p align = "center">
 <img src = "https://github.com/ninomcgowan/StompBox3000/blob/d40fe8afb14c583282314d7fb208af20353b14d9/Nhu-Drawing.jpg" height="300">
 
-It's great to be in this team and work on the guitar pedal project. This project helped me to learn more about signal processing and incorporate both hardware and software to make a good project. I hope you all will enjoy this project.
+It's great to be in this team and work on the guitar pedal project. This project helped me to learn more about signal processing and incorporate both hardware and software to make a working product. I hope you all will enjoy this project.
 
 ### [Jordan Hamlett](https://github.com/hamletje)
 Hey, I'm Jordan! Currently, I am a Junior Electrical Engineering major with an interest in power electronics and renewable energy. Some fun facts about me are that I am in a band called Resonance and I'm from the beautiful Caribbean nation of St. Vincent and the Grenadines.
