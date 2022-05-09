@@ -1,4 +1,4 @@
-# Videos
+## Description
 This page compiles all of our demonstration videos. 
 
 For our first milestone, we uploaded each effect individually to the Arduino to ensure that each of them worked.
