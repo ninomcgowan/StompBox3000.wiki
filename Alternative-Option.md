@@ -60,6 +60,6 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 
 ## Schematic & Board Design
 
-<img align="right" width="600" height="400" src="https://user-images.githubusercontent.com/98726670/166178568-c6d609c6-92ff-4ab8-a8f3-3b541c71427b.png">
+<img align="right" width="400" height="400" src="https://user-images.githubusercontent.com/98726670/166178568-c6d609c6-92ff-4ab8-a8f3-3b541c71427b.png">
 
-<img width="500" height="400" src="https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png">
+<img width="300" height="400" src="https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png">
