@@ -42,4 +42,4 @@ It's pretty simple, right? Let's go to the next section to see how it sounds. On
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=9) to see how the echo sounds.
 
 <p align="center">
-<img src="https://github.com/ninomcgowan/StompBox3000/blob/baebd29c1fd2841d27315f12e4b602a03e780487/Images/echo.gif">
+<img src="https://github.com/ninomcgowan/StompBox3000/blob/50fb7c1140df3b015fa13aa905b7c4bcaf751e11/Images/reverse.gif">
