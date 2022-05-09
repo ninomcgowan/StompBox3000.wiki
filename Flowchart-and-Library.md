@@ -9,7 +9,7 @@ In this section, we will give you an overview of how to use the system. Image 1 
 
 Basically, two buttons are used to select different effects. Those two buttons are already on the shield board, which were described in [Hardware page](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option) already. Those effects are displayed to the OLED which allows the users to know which effect is playing.
 
---- GIF goes here
+![Demonstration Video](https://github.com/ninomcgowan/StompBox3000/blob/364c353ed4a5368f9def7f5e9d862ea60036a3d9/Images/two-button-function.gif)
 
 The right most button is used to move forward, and the left one is used to move backward. There are six effects in total, which will be describes in details in the next sections:
 * [Echo Effect](https://github.com/ninomcgowan/StompBox3000/wiki/Echo-Effect) - A short sample is recorded and played after the original sound some delay time. 
