@@ -22,8 +22,26 @@ The rightmost button is used to move forward, and the left one is used to move b
 
 ## Library
 
-One amazing thing about this board is that it comes with a [library](https://github.com/ninomcgowan/StompBox3000/tree/main/audio-hacker-master) which allows us to use the shield much easier. Let me introduce to you to some important functions in the library.
+One amazing thing about this board is that it comes with a [library](https://github.com/ninomcgowan/StompBox3000/tree/main/audio-hacker-master) which allows us to use the shield much easier. Let me introduce you to some important functions in the library.
 
+From the description of the [shield](https://github.com/ninomcgowan/StompBox3000/wiki/Alternative-Option), we all know that the shield has two SRAMs on it. To write to the SRAMs, these are the functions that we use to utilize the memory. 
+```
+void writeSRAM(byte chipNumber, long address, byte data);
+void writeSRAM(byte chipNumber, long address, byte *buf, int len);
+void writeSRAM(byte chipNumber, long address, unsigned int data);
+```
+Remember we have two SRAMs, so one of them will have 0 for the chipNumber argument here and 1 for the other one. You can select which SRAMs to write to with this argument. Then it takes the address that you want to write to the chip. Also, you can write to it a byte, a buffer, or an integer up to your demand. 
+
+Similarly, you can read the SRAMs with similar functions. One is used to read a byte, and the other is used to read a buffer of data.
+```
+byte readSRAM(byte chipNumber, long address);
+void readSRAM(byte chipNumber, long address, byte *buf, int len);
+```
+Another two important functions are to read and to convert the signal from analog to digital back and forward. 
+```
+unsigned int readADC();
+void writeDAC(unsigned int signal);
+```
 
 
 
