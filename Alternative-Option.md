@@ -1,7 +1,14 @@
 # Arduino Shield Board
 ## What is it?
 
-The Arduino shield we purchased allows you to perform real-time digital signal processing by recording audio samples into memory and playing them back. Stemming from this we manipulated the audio to build effects and synthesize entirely new sounds. This was all done in the Arduino IDE.
+The Arduino shield we purchased allows you to perform real-time digital signal processing by recording audio samples into memory and playing them back. Stemming from this we manipulated the audio to build effects and synthesize entirely new sounds. This was all done in the Arduino IDE. Figure 1 shows how the shield looks like, and you definitely buy one for yourself following this [link](https://nootropicdesign.com/audio-hacker/).
+
+<p align = "center">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/b5ca181274722d35a683592328607650e1d3bd10/Images/audioHacker-assembled.png" width="500">
+</p>
+<p align = "center">
+<b>Figure 1 - Overview of the Shield
+</p>
 
 High quality 12-bit ADC and 12-bit DAC. Realtime ADC sampling and output to DAC at 44.1 kHz.
 256K SRAM for recording/playback of audio samples. No SD card is needed! High-speed SRAM allows fast access to audio data for realtime processing and mixing.
@@ -39,8 +46,9 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 <br/><br/>
 
 
-### Memory Capacity 
- - The Audio Hacker has 256K of serial SRAM to store audio samples. You can store multiple samples if you divide the memory into banks or chunks, but there is an upper bound on the total amount of audio that can be recorded. The amount of audio that can be stored depends upon the sample rate and the bit resolution. Both of these affect the quality of the audio. Higher quality means less capacity.
+## Memory Capacity 
+
+The Audio Hacker has 256K of serial SRAM to store audio samples. You can store multiple samples if you divide the memory into banks or chunks, but there is an upper bound on the total amount of audio that can be recorded. The amount of audio that can be stored depends upon the sample rate and the bit resolution. Both of these affect the quality of the audio. Higher quality means less capacity.
 
 ## Integrated Circuit Breakdown
 
