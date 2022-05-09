@@ -1,3 +1,72 @@
+# SUART Communication
+
+## What is SUART Communication?
+
+There are three types of communication that you can implement on Arduino: I2C, SPI, and UART. UART, which stands for Universal Asynchronous Reception and Transmission, is a simple serial communication protocol that allows the host (Arduino) to communicate with serial devices. UART supports bidirectional, asynchronous, and serial data transmission. It uses 2 data lines to communicate with each other which are: TX (Pin 1) and RX (Pin 0) [1].
+* TX – Used for transmitting
+* RX – Used for receiving
+ 
+Built on UART communication, SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). For more information about the library, please refer to this [link](https://www.arduino.cc/en/Reference/softwareSerial).
+
+### Hardware - Schematics
+
+To enable SUART communication, we also need to connect the D2 and D3 of the two Arduinos. Also, to make sure that they share the same ground, we connect two GND pins of them together. 
+
+<img align="right" width="500" height="230" src="https://github.com/ninomcgowan/StompBox3000/blob/742d318e9a3abbb00774d29b702d40d262c35dbf/Images/SUART-Communication.PNG">
+
+&emsp; <b>Table 2 - SUART Communication
+
+|     Arduino 1 |    Arduino 2  |
+| ------------- | ------------- |
+|      D2       |       D3      |
+|      D3       |       D2      |
+|      GND      |       GND     |
+
+<br/><br/>
+
+## Software - Coding
+
+It's very easy to implement SUART communication. We need to implement them in both Arduinos, which are [multiEffect](https://github.com/ninomcgowan/StompBox3000/tree/main/multiEffects) and [slave](https://github.com/ninomcgowan/StompBox3000/tree/main/slave) files. First, we need to include the library for both files.
+
+```
+#include<SoftwareSerial.h>
+```
+Then in the [slave](https://github.com/ninomcgowan/StompBox3000/tree/main/slave) file, we declare the transmitting and receiving pins, which are D2 and D3. 
+
+```
+SoftwareSerial  SUART(2, 3); //SRX of UNO = 2, STX of UNO = 3
+```
+Next, for both, we start the communication in the setup section. 
+
+```
+SUART.begin(9600);
+```
+In [slave](https://github.com/ninomcgowan/StompBox3000/tree/main/slave), to read the transmitted data, we check if there is data transmitted and then read it.
+```
+while (!SUART.available()) {}
+byte b1 = SUART.read();
+```
+From the transmitter side, it's simply a write function to send the data. 
+```
+SUART.write(data)
+```
+Note: since the communication sends the data byte by bytes, we need to do some "conversion" to send an integer. 
+Basically, a byte is relevant to 256. So, we split the number into two parts, the division result and the remainder.
+```
+SUART.write(number / 256);
+SUART.write(number % 256);
+```
+Then, from the receiver, we reverse the process to have the actual number back. Below is the piece of code from the [slave](https://github.com/ninomcgowan/StompBox3000/tree/main/slave).
+```
+byte b1 = SUART.read();
+byte b2 = SUART.read();
+val = b1*256  + b2;
+```
+
+
+
+# OLED Display
+
 ## What is OLED Display?
 
 <p align="center">
@@ -6,19 +75,9 @@
 <p align="center">
 <b> Image 1 - OLED display
 
-OLED (Organic Light-Emitting Diode) Display is an alternative for the LCD display. If you have work with LCD display before, we may have known that LCD display requires a lot of connections, which is so bothersome. OLED Display is so much better to use, and we are going to use the left one showed in image 1. 
+OLED (Organic Light-Emitting Diode) Display is an alternative to the LCD display. If you have worked with LCD display before, we may have known that LCD display requires a lot of connections, which is so bothersome. OLED Display is so much better to use, and we are going to use the left one showed in image 1. 
 
 If you are into how the OLED display works, please refer to this [link](https://www.explainthatstuff.com/how-oleds-and-leps-work.html). For now, we will move on to use it in our project.
-
-## What is SUART Communication?
-
-There are three types of communication that you can implement on Arduino: I2C, SPI, and UART. UART, which stands for Universal Asynchronous Reception and Transmission, is a simple serial communication protocol that allows the host (Arduino) to communicate with serial devices. UART supports bidirectional, asynchronous, and serial data transmission. It uses 2 data lines to communicate with each other which are: TX (Pin 1) and RX (Pin 0) [1].
-* TX – Used for transmitting
-* RX – Used for receiving
- 
-Built on UART communication, SUART library is developed by Arduino to allow serial communication on other digital pins of the Arduino, using software to replicate the functionality (hence the name "SoftwareSerial"). 
-
-https://www.arduino.cc/en/Reference/softwareSerial
 
 ## How to interface it with Arduino
 
@@ -42,30 +101,10 @@ The figure below shows you how to connect the OLED display to the Arduino.
 | OLED GND      |     GND       |
 
 <br/><br/>
-In addition to that, to enable SUART communication, we also need to connect D2 and D3 of the two Arduinos. Also, to make sure that they share the same ground, we connect two GND pins of them together. 
 
-<img align="right" width="500" height="230" src="https://github.com/ninomcgowan/StompBox3000/blob/742d318e9a3abbb00774d29b702d40d262c35dbf/Images/SUART-Communication.PNG">
+## Software - Coding
 
-&emsp; <b>Table 2 - SUART Communication
-
-|     Arduino 1 |    Arduino 2  |
-| ------------- | ------------- |
-|      D2       |       D3      |
-|      D3       |       D2      |
-|      GND      |       GND     |
-
-<br/>
-
-### Software - Coding
-Once you set up your OLED with the Arduino shown the schematics section, you are ready to try this [testing code](https://github.com/ptyn7600/snake-game-tilting/blob/main/HelloWorld/HelloWorld.ino). It will print out "Hello World" to the screen, shown in Image 2 below. 
-
-<p align="center">
-<img width="600" height="500" src="https://github.com/ptyn7600/snake-game-tilting/blob/d679c64f318ea1b0a1182fe835c29d7803050e4f/Images/helloWorldOLED.jpg">
-
-<p align="center">
-<b> Image 2 - OLED display "Hello World"
-
-If your OLED shows nothing, check your hardware setup again. Also, make sure you install the correct library for the OLED. For the OLED I bought, I used U8glib.h library. Some OLEDs from Adafruit use the Adafruit library, so double-check what you need by looking at the part you bought.
+Firstly, we need to install the correct library for the OLED. For the OLED I bought, I used U8glib.h library. Some OLEDs from Adafruit use the Adafruit library, so double-check what you need by looking at the part you bought.
 ```
 #include "U8glib.h"
 ```
@@ -77,29 +116,9 @@ It's pretty simple to use the OLED. Follow this syntax to set the display
     // print something in here
   } while (u8g.nextPage());
 ```
-To set the font, simply use setFont(). In this game, we use two types of fonts:
-```
-// For big size font
-u8g.setFont(u8g_font_gdr14r);
-// For small size font
-u8g.setFont(u8g_font_9x18);
-```
-To set the position to print:
-```
-u8g.setPrintPos(vertical, horrizontal);
-```
-To print something out:
-```
-u8g.print("Something here");
-```
-To draw a box:
-```
-u8g.drawBox(xLength, yLength, xStart, yStart);
-```
-To draw a frame of a box:
-```
-u8g.drawFrame(xLength, yLength, xStart, yStart);
-```
-That is all you need to know in the code to use the OLED display. In the last section, I will show you the code that we use frequently in the game.
+In this project, we use u8g.drawBitmapP() function to draw what we want to show. Please refer to this [link](https://miliohm.com/how-to-draw-or-print-bitmap-to-oled-display-arduino/) to see the steps of drawing images on the OLED. Basically, you need to create the BMP files, and I use paint software on Microsoft to create them. Then, LCD Assistant is used to generate the bit array. Finally, in the code, we draw them as following: 
 
-## Using OLED Display in this Project
+```
+u8g.drawBitmapP( 0, 0, 16, 64, echo); // echo is the name of the array I generated
+```
+
