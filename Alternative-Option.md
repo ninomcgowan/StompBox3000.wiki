@@ -30,10 +30,14 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
  - allows you to amplify weak input signals.
 <br/><br/>
 
+
 ### [Output Volume](https://www.digikey.com/en/products/result?s=N4IgTCBcDaIIwAYAEBrA9gCwLZIIYFcATASzSQAc0AXEAXQF8g)
 
-<p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/167284054-e42b1461-2cfe-49dd-a0af-4fd020cc40ab.png" height="150">
+<img align="right" width="200" height="100" src="https://user-images.githubusercontent.com/98726670/167284054-e42b1461-2cfe-49dd-a0af-4fd020cc40ab.png">
+
+ - allows you to amplify weak output signals.
+<br/><br/>
+
 
 ### Memory Capacity 
  - The Audio Hacker has 256K of serial SRAM to store audio samples. You can store multiple samples if you divide the memory into banks or chunks, but there is an upper bound on the total amount of audio that can be recorded. The amount of audio that can be stored depends upon the sample rate and the bit resolution. Both of these affect the quality of the audio. Higher quality means less capacity.
@@ -63,3 +67,6 @@ Record about 9 seconds of high quality audio at 22 kHz with 12-bit resolution to
 <img align="right" width="400" height="300" src="https://user-images.githubusercontent.com/98726670/166178568-c6d609c6-92ff-4ab8-a8f3-3b541c71427b.png">
 
 <img width="400" height="300" src="https://user-images.githubusercontent.com/98726670/166178839-2e7834a7-d743-4733-849e-130164fba99e.png">
+
+The schematic on the left above shows how the components on the board are connected while the model on the right above shows how the schematic looks in the real PCB layout. This was rendered in Altium designer.
+
