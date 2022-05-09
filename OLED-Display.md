@@ -15,7 +15,7 @@ If you are into how the OLED display works, please refer to this [link](https://
 There are three types of communication that you can implement on Arduino: I2C, SPI, and UART. UART, which stands for Universal Asynchronous Reception and Transmission, is a simple serial communication protocol that allows the host (Arduino) to communicate with serial devices. UART supports bidirectional, asynchronous, and serial data transmission. It uses 2 data lines to communicate with each other which are: TX (Pin 1) and RX (Pin 0) [1].
 * TX – Used for transmitting
 * RX – Used for receiving
-
+ 
 They are connected between two devices (eg. USB on Arduino and computer)SUART stands for Soft Universal Asynchronous Receiver/Transmitter. It is a hardware device (or circuit) used for serial communication between two devices.
 
 https://www.arduino.cc/en/Reference/softwareSerial
