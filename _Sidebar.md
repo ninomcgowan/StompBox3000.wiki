@@ -1,7 +1,6 @@
 # Overview
 ### [Introduction](https://github.com/ninomcgowan/StompBox3000/wiki/Introduction) <br/>
 ### [Meet The Team!](https://github.com/ninomcgowan/StompBox3000/wiki/Meet-the-team!)<br/>
-### [Progression](https://github.com/ninomcgowan/StompBox3000/wiki/Progression)<br/>
 ### [Video Demonstration](https://github.com/ninomcgowan/StompBox3000/wiki/Video-Demonstration) <br/>
 
 # Hardware
