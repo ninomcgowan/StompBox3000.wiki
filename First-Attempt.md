@@ -3,7 +3,7 @@ In our initial attempt, we wanted to build everything from scratch. This include
  
 
 <p align = "center">
-<img src = "https://user-images.githubusercontent.com/98726670/166182052-414891a9-41bd-4c0a-bcc3-ca732df9d38b.png" height="300">
+<img src = "https://user-images.githubusercontent.com/98726670/166182052-414891a9-41bd-4c0a-bcc3-ca732df9d38b.png" width="400" height="400">
 </p>
 <p align = "center">
 <b>Image 1 - The Schematics of the Prototype
