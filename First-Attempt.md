@@ -13,7 +13,13 @@ In our initial attempt, we wanted to build everything from scratch. This include
 ### Input Amplification Circuit:
 The following circuit was used before the input signal reached the Arduino. We obtained the schematic for the input, and got it working with the arduino on March 18th. All it is a simple amplification circuit, which is done because the signal from the 3.5 mm jack is too small to get accurate readings from.
 
-![image](https://user-images.githubusercontent.com/98726670/166180865-9e2ba37a-2d30-46a5-9355-17bb0e3bfb93.png)
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/98726670/166180865-9e2ba37a-2d30-46a5-9355-17bb0e3bfb93.png" width="400" height="400">
+</p>
+<p align = "center">
+<b>Image 1 - The Schematics of the Prototype
+</p>
+
 
 Input 10kHz Signal measured on an oscilloscope:
 
