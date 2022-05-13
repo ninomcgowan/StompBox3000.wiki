@@ -1,7 +1,13 @@
 ## Description
 In our initial attempt, we wanted to build everything from scratch. This included all of the electronics involved in amplifying the signals as well as coding in the embedded system. We drafted the following prototype block diagram:
  
-![prototype](https://user-images.githubusercontent.com/98726670/166182052-414891a9-41bd-4c0a-bcc3-ca732df9d38b.png)
+
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/98726670/166182052-414891a9-41bd-4c0a-bcc3-ca732df9d38b.png" height="300">
+</p>
+<p align = "center">
+<b>Image 1 - 
+</p>
 
 ## Schematics
 ### Input Amplification Circuit:
