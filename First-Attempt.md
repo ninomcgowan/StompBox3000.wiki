@@ -45,9 +45,8 @@ We used dialectric capacitors from source to ground to reduce the noise of the s
 
 ## Video Demonstration
 
-By combining the input and output circuit, we successfully get the audio input and play it back. Although attaching the capacitor helps us to reduce the noise, wiring on the breadboard is still bad to get a constantly good outcome. 
-Here is the [video link](https://youtu.be/Q9FgCc7oREU) to show how the circuit we built from scratch works.
-We completed the prototype by April 5th.
+By combining the input and output circuit, we successfully get the audio input and play it back.  Here is the [video link](https://youtu.be/Q9FgCc7oREU) to show how the circuit we built from scratch works. Although attaching the capacitor helps us to reduce the noise, and the design worked, wiring on the breadboard is still bad to get a constantly good outcome.
+
 <p align="center">
 <img src="https://github.com/ninomcgowan/StompBox3000/blob/0d1fbd303e6351421a934ce31b22bbdd527bbbb5/First_Attempt_Demonstration.gif" width="600" height="400">
 
