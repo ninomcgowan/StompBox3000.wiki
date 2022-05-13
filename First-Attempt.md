@@ -5,7 +5,7 @@ In our initial attempt, we wanted to build everything from scratch. This include
 
 ## Schematics
 ### Input Amplification Circuit:
-The following circuit was used before the input signal reached the Arduino. 
+The following circuit was used before the input signal reached the Arduino. We obtained the schematic for the input, and got it working with the arduino on March 18th. All it is a simple amplification circuit, which is done because the signal from the 3.5 mm jack is too small to get accurate readings from.
 
 ![image](https://user-images.githubusercontent.com/98726670/166180865-9e2ba37a-2d30-46a5-9355-17bb0e3bfb93.png)
 
@@ -15,8 +15,10 @@ Input 10kHz Signal measured on an oscilloscope:
 
 ### Output Amplification Circuit:
 We used the LM386 to amplify the output signal. The circuit we used was derived from the datasheet.
+We had the the Arduino output a PWM wave which substituted a real analog signal. This signal went into amplification circuitry via the op amp and then to a 8 W speaker.
 
 ![image](https://user-images.githubusercontent.com/98726670/166179034-2cfd9ab8-5122-4a80-80ed-1e3a33ffe5df.png)
+
 
 
 Noisy Output Signal:
@@ -27,10 +29,12 @@ Corrected Output Signal:
 
 <img src="https://user-images.githubusercontent.com/98726670/166183528-ae7848a1-28f6-468f-b9cf-98a16d2b7bf6.jpg" width="600" height="400">
 
+We used dialectric capacitors from source to ground to reduce the noise of the signal. We used the map function, which converted the 10 bit value from the Arduino's adc to the 8 bit output that the Analog Write function uses. Finally, we replaced bad wires to make the signal clearer. This fully functional input and output prototype was completed by 
 
 ## Video Demonstration
 
 Here is the [video link](https://youtu.be/Q9FgCc7oREU) to show how the circuit we built from scratch works.
+We completed the prototype by April 5th.
 
 <img src="https://github.com/ninomcgowan/StompBox3000/blob/0d1fbd303e6351421a934ce31b22bbdd527bbbb5/First_Attempt_Demonstration.gif" width="600" height="400">
 
