@@ -11,7 +11,7 @@ echoDelay = analogRead(0) * 30;
 
 echoDelay is number of memory slots back into the past to read for the echo. It must always be a factor of 3 since 2 samples (the minimum amount of sound that can be stored) require at least 3-bytes of SRAM data.
 
-# Reading the signal
+### Reading the signal
 ```
 if (evenCycle) {
     long echoAddress = address - echoDelay;
@@ -35,7 +35,7 @@ if (evenCycle) {
 ```
 Since audio has 2 samples, the actual calculation of address and what to store in the echo itself is done only on even cycles of the CPU. Given the speed at which the Arduino operates, it is more than enough to feel instantaneous. The starting address of the echo is determined by subtracting the current address of the signal and subtracting it by the amount of echo we defined to want. Since an address cannot be zero, it is added by the constant MAX address to ensure it always is positive. After that, we read the audio in the following line and store it in readBuf. The readSRAMPacked function is used to read the digitized signal set at a given address in this case the echoAddress. After that, we ensure that the data being read is indeed not empty and dummy values (in this case 2048 since that is our sampling rate) are fed to the variables to ensure that they work. 
 
-# Writing the signal
+### Writing the signal
 ```
 if (evenCycle) {
     writeBuf = signal;
@@ -51,7 +51,7 @@ if (evenCycle) {
 
 This part is more straight forward. During even cycles, we set the writeBuff to equal the signal we take from the ADC. In odd cycles, we store it on the SRAM modules using the writeSRAMPacked function. You will notice that we increment the address by 3. As previously explained, this is due to the fact that 3 is the minimum number of memory address that we can write to and to seek the next sample would mean incrementing by three. If address exceeds the max, we set it back to 0 and set the echoWrapped flag to true so that it is dealt with appropriately in the read part of the program. 
 
-# Adding the echo to the original signal
+### Adding the echo to the original signal
 ```
 mix = signal-2048;
   echo = echo >> 1; // attenuate echo
