@@ -68,28 +68,6 @@ mix = signal-2048;
 
 After reading and writing the audio to the SRAM, we then create a variable mix used to temporarily store the addition of the regular signal and the echo. We decrement signal by 2048 to make room for the echo on the mix. We then attenuate the echo signal as well to ensure it matches the other audio that is playing. We also set the bounds for mix which for our device falls between -2048 and 2047. After all of the signals are added in a way that makes sense (namely within bounds), 2048 is added back into to mix which is set to playbackBuf which is the variable that is ultimately sent out of the ADC and is our final signal.
 
-First, we will need to read the input signal, which is the analog signal, and convert to the digital signal as follows:
-
-```
- signal = AudioHacker.readADC();
-```
-Then we'll write the signal into the memory. Here, we are using SRAM chip 1 as follows. Note that writeBuf is a buffer to keep track of what to store in the memory. The address is used to specify the starting index of the location where we write data. the 1 is just a measure to ensure that write is enabled.
-```
-AudioHacker.writeSRAMPacked(1, address, writeBuf, signal);
-```
-
-To mix two signals, we will categorize the signals into two groups: the even cycles and odd cycles. In even cycle, we will play the original sound by setting the output signal to the original signal as follows:
-```
- writeBuf = signal;
-```
-In odd cycle, we set the output signal 
-
-
-When all is set, we will play the output signal by calling the function as follows:
-```
-AudioHacker.writeDAC(playbackBuf);
-```
-
 ## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=9) to see how the echo sounds.
