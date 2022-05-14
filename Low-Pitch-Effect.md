@@ -30,10 +30,6 @@ byte counterMod = 2;
   }
   
   writeAddress++;
-  if (writeAddress >= GRAINSIZE) {
-    writeAddress = 0; // loop around to beginning of grain
-    readAddress = 0;
-  }
 ```
 
 ## Video Demonstration
