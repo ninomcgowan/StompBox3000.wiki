@@ -1,8 +1,8 @@
-### What is Filter Effect?
+## What is Filter Effect?
 
-### How to Implement the Filter Effect
+## How to Implement the Filter Effect
 
-### Video Demonstration
+## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=32) to see how the echo sounds.
 
