@@ -1,7 +1,6 @@
 ## Description
-This page compiles all of our demonstration videos. 
 
-For our first milestone, we uploaded each effect individually to the Arduino to ensure that each of them worked.
+This page compiles all of our demonstration videos. For our first milestone, we uploaded each effect individually to the Arduino to ensure that each of them worked.
 
 Once we determined that each effect worked, in the second milestone we combined the effects in the code (as shown in the [software section](https://github.com/ninomcgowan/StompBox3000/wiki/Put-Everything-Together)) to have a Multi-Effect (Multi-FX) array available from one upload to the Arduino which could be toggled with a button. An OLED display was also implemented. The good thing about this board is that it can be tested using a guitar or any standard 3.5 mm connection. For ease of debugging and testing you may notice that our multi-fx video is done using a standard connection to a laptop while the individual effects were tested on a guitar.
 
