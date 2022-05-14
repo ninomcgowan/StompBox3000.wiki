@@ -4,6 +4,19 @@ The audio filters are the electronic circuits designed to amplify or attenuate a
 
 ## How to Implement the Filter Effect
 
+```
+AudioHacker.writeDAC(playbackBuf);
+int reading = AudioHacker.readADC() - 2048;
+
+int highPass = reading - buf0;
+int bandPass = buf0 - buf1;
+int tmp = highPass + (feedback * bandPass >> 8);
+buf0 += ((long)filterCutoff * tmp) >> 8;
+buf1 += ((long)filterCutoff * (buf0 - buf1)) >> 8;
+reading = buf1;
+playbackBuf = reading + 2048;
+```
+
 ## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=32) to see how the echo sounds.
