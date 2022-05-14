@@ -12,12 +12,22 @@ int bandPass = buf0 - buf1;
 int tmp = highPass + (feedback * bandPass >> 8);
 buf0 += ((long)filterCutoff * tmp) >> 8;
 buf1 += ((long)filterCutoff * (buf0 - buf1)) >> 8;
+```
+All three filters are included in the above code. Next step is to assign appropriate output signal to the reading variable.Specifically, buf1 is used to generate low pass filter:
+```
 reading = buf1;
+```
+bandPass is used to generate band pass filter:
+```
+reading = bandPass;
+```
+highPass is used to generate high pass filter:
+```
+reading = highPass;
+```
+Final step is to play the signal as follows:
+```
 playbackBuf = reading + 2048;
-```
-
-
-```
 AudioHacker.writeDAC(playbackBuf);
 ```
 
