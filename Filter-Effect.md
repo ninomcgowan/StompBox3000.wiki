@@ -4,15 +4,18 @@ The audio filters are the electronic circuits designed to amplify or attenuate a
 
 ## How to Implement the Filter Effect
 
+To get a filter, we need two cutoff frequencies. In the code, buf0 and buf1 are set as the low and high cutoff frequency of the filter. 
+Then, we only need to read the signal, and subtract the signal from the cutoff frequencies as follows:
+
 ```
 int reading = AudioHacker.readADC() - 2048;
-
 int highPass = reading - buf0;
 int bandPass = buf0 - buf1;
 int tmp = highPass + (feedback * bandPass >> 8);
 buf0 += ((long)filterCutoff * tmp) >> 8;
 buf1 += ((long)filterCutoff * (buf0 - buf1)) >> 8;
 ```
+
 All three filters are included in the above code. Next step is to assign appropriate output signal to the reading variable.Specifically, buf1 is used to generate low pass filter:
 ```
 reading = buf1;
