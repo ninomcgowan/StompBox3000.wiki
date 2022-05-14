@@ -32,9 +32,6 @@ byte counterMod = 2;
   
   writeAddress++;
 ```
-
-Basically, we read the signal.
-
 ## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=14) to see how the low pitch sounds.
