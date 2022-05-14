@@ -1,3 +1,9 @@
+We have in total four members in the group. Some majors in Computer Engineering, some are in Electrical Engineering, and some are Computer Science. We presented our project to other, and we had a picture of us below. We have had a lot of fun. 
+
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/5cf83718e067da67cde662bf5c2dfdd31dc3adfb/Images/group-image-2.jpg" height="300">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/5cf83718e067da67cde662bf5c2dfdd31dc3adfb/Images/group-image-1.jpg" height="300">
+
+
 ### [Tra Yen Nhu Phan](https://github.com/ptyn7600)
 
 Hi everyone, I'm Nhu. I'm a junior in Computer Engineering at the time I am writing this. Besides my major, I love movies or shows about space because I enjoy learning about the universe. I majored in Physics when I was in high school, so I love to learn about how the universe works. In my free time, I love cooking, playing music, and drawing. Here is one drawing the I made last year
