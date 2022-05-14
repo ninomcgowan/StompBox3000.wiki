@@ -9,18 +9,24 @@ The code below shows how we implement that algorithm:
 ```
 #define GRAINSIZE 512
 byte counterMod = 2;
-
+```
+Grainsize is used to partially distort the signal and to give it the 80s synth aesthetic the SNES was known for. Counter mod is used to regulate how much of the signal we want to modulate to sound like an 8-bit system. 2 is the sweet spot as anything more makes it sound unrecognisable and anything less barely has any effect.
+```
  AudioHacker.writeDAC(output);
  signal = AudioHacker.readADC();
  buf[writeAddress] = signal;
+```
+The following code is used to write the audio generated so far to the ADC while the next signal is simultaneously read. This is then written into the SRAM for manipulation.
 
+```
  counter++;
  if (((counter % counterMod) != 0) || (normal)) {
     output = buf[readAddress];
     readAddress++;
-  
-    // cross-fade output if we are approaching the end of the grain
-    // mix the output with the current realtime signal
+```
+After that, we then increment our counter which is checked against counterMod to determine if this sample is allowed to pass through or not. It is also allowed to pass through if the normal flag is turned on in which case this code only acts as a bypass. 
+
+```    
     unsigned int distance = GRAINSIZE - writeAddress;
     if (distance <= 16) {
       // weighted average of output and current input yields 16 bit number
@@ -32,6 +38,11 @@ byte counterMod = 2;
   
   writeAddress++;
 ```
+We then cross-fade output if we are approaching the end of the grain. Since we mix the output with the current realtime signal, we need to make sure that the 8-bit effect is only 12 bits as we have to set output equal to the addition of the current signal as well as the low pitch overlay which should not exceed 12 bits. This is achieved by shifting the mix by 4 bits to the right and we know if it is greater than 12 bits by calculating the distance using the writeAddress and GRAINSIZE.
+
+After that we advance our writeAddress and continue our iterations.
+
+
 ## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=14) to see how the low pitch sounds.
