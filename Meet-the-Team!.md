@@ -25,3 +25,8 @@ Hey, my name is Nino McGowan and I am a junior computer engineering major. Outsi
 This team was very fun to work with because we worked well together. Outside of the project, I enjoyed getting to know my group members and their interests outside of school. 
 
 ### [Tanmay Bhatkar](https://github.com/bhatkatm)
+Hey, my name is Tanmay Bhatkar. I am a Computer Engineering and Computer Science major. I am currently in my junior year. I hail from India from the city of Pune which is the largest IT hub in the world. In my spare time, I love playing cricket
+
+![image](https://user-images.githubusercontent.com/92557357/168406870-6ec491e8-5aaf-46e0-825f-105be6d2ebf0.png)
+
+This team was a very collaborative and proactive team in that everyone did the tasks that were assigned to them and was always willing to help out. There was absolutely no egos and it made working on this project feel fun and less like a chore. This project brought together my majors in interesting ways that deepened my understanding of both of them. 
