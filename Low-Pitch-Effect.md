@@ -3,6 +3,34 @@ Low Pitch effect or as some of our team likes to call it, "The 8-bit video game 
 
 ## How to Implement the Low Pitch Effect
 
+```
+ AudioHacker.writeDAC(output);
+ signal = AudioHacker.readADC();
+ buf[writeAddress] = signal;
+
+ counter++;
+ if (((counter % counterMod) != 0) || (normal)) {
+    output = buf[readAddress];
+    readAddress++;
+  
+    // cross-fade output if we are approaching the end of the grain
+    // mix the output with the current realtime signal
+    unsigned int distance = GRAINSIZE - writeAddress;
+    if (distance <= 16) {
+      // weighted average of output and current input yields 16 bit number
+      unsigned int s = (output * distance) + (signal * (16-distance)); 
+      s = s >> 4; // reduce to 12 bits.
+      output = s;
+    }
+  }
+  
+  writeAddress++;
+  if (writeAddress >= GRAINSIZE) {
+    writeAddress = 0; // loop around to beginning of grain
+    readAddress = 0;
+  }
+```
+
 ## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=14) to see how the low pitch sounds.
