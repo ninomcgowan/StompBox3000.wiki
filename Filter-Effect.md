@@ -5,7 +5,6 @@ The audio filters are the electronic circuits designed to amplify or attenuate a
 ## How to Implement the Filter Effect
 
 ```
-AudioHacker.writeDAC(playbackBuf);
 int reading = AudioHacker.readADC() - 2048;
 
 int highPass = reading - buf0;
@@ -15,6 +14,11 @@ buf0 += ((long)filterCutoff * tmp) >> 8;
 buf1 += ((long)filterCutoff * (buf0 - buf1)) >> 8;
 reading = buf1;
 playbackBuf = reading + 2048;
+```
+
+
+```
+AudioHacker.writeDAC(playbackBuf);
 ```
 
 ## Video Demonstration
