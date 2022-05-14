@@ -1,6 +1,6 @@
 We have in total four members in the group. Some majors in Computer Engineering, some are in Electrical Engineering, and some are Computer Science. We presented our project to other, and we had a picture of us below. We have had a lot of fun. 
 
-<img src = "https://github.com/ninomcgowan/StompBox3000/blob/5cf83718e067da67cde662bf5c2dfdd31dc3adfb/Images/group-image-2.jpg" height="300">
+<img src = "https://github.com/ninomcgowan/StompBox3000/blob/5cf83718e067da67cde662bf5c2dfdd31dc3adfb/Images/group-image-2.jpg" width="400" height="300">
 <img src = "https://github.com/ninomcgowan/StompBox3000/blob/5cf83718e067da67cde662bf5c2dfdd31dc3adfb/Images/group-image-1.jpg" height="300">
 
 
