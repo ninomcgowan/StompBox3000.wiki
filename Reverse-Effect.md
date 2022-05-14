@@ -1,8 +1,8 @@
-### What is Reverse Effect?
+## What is Reverse Effect?
 
 This is a pretty simple effect, and the name tells everything. This effect will reverse the audio sample. It's also straightforward to implement this effect. The idea is to store an audio sample in the memory and read the memory backward. Refer to the later section to see in detail how we implement it in coding.
 
-### How to Implement the Reverse Effect
+## How to Implement the Reverse Effect
 
 <p align="center">
 <img width="500" height="130" src="https://github.com/ninomcgowan/StompBox3000/blob/f20ab207e4f390c80d2070d88c7c16b4301726bf/Images/reverse-diagram.png">
@@ -37,7 +37,7 @@ To play the reverse signal, we simply convert our output signal from digital bac
 
 It's pretty simple, right? Let's go to the next section to see how it sounds. One note is that since we need to have enough a certain amount of audio sample to playback, there is initially a delay when you first switch to the effect. 
 
-### Video Demonstration
+## Video Demonstration
 
 Here is the [Youtube link](https://youtu.be/yD9j0BP6wDw?t=23) to see how the reverse sounds.
 
