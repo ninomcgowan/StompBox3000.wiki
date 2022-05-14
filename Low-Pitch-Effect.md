@@ -5,6 +5,7 @@ Low Pitch effect or as some of our team likes to call it, "The 8-bit video game 
 
 We are implementing the low pitch effect in real time using granular synthesis algorithm. Granular synthesis is rather complex, but it involves dividing the sample up into small fragments called “grains." When playing back a sample, if we want the pitch higher, we play the grain at a higher speed, but we play it over and over again until it takes the same amount of time as the grain played at original speed. Likewise, to lower pitch, we play each grain at a slower speed, but move onto the next grain sooner so that the overall sample has the same duration.
 
+The code below shows how we implement that algorithm:
 ```
 #define GRAINSIZE 512
 byte counterMod = 2;
@@ -31,6 +32,8 @@ byte counterMod = 2;
   
   writeAddress++;
 ```
+
+Basically, we read the signal.
 
 ## Video Demonstration
 
