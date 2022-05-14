@@ -1,6 +1,6 @@
 ## What is Filter Effect?
 
-The audio filters are the electronic circuits designed to amplify or attenuate a certain range of frequency components. This helps eliminate the unwanted noise from the audio signal and improves the tone of the output audio. Filters play a major role in telecommunication and audio electronics.
+The audio filters are the electronic circuits designed to amplify or attenuate a certain range of frequency components. This helps eliminate the unwanted noise from the audio signal and improves the tone of the output audio. Filters play a major role in telecommunication and audio electronics. In this project, we implement three basic filters: low pass, bandpass, and high pass filter. Let's go to the next section to see how we implement them in the coding.
 
 ## How to Implement the Filter Effect
 
